@@ -24,6 +24,18 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "64f0dc7a-a4a1-48e5-ba91-afd37e4fe87a"
+      }
+    },
+    "owner": "medic0525",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/64f0dc7a-a4a1-48e5-ba91-afd37e4fe87a"
     }
   }
 }
